@@ -1,0 +1,4 @@
+# Template tables for standardize reporting
+Template tables have been defined to standardize the report of radiomics computation. Each table refers to a particular computational step during feature extraction. For example, the template table called "FeatureTable.csv" describes the features, their units etc etc. The template tables, filled in with 1 example are available here (in .csv format). Please note that the name of the headers should not be altered, since are used to perform the mapping. Instructions to fill in the tables are available here.
+Below we provide a small description of each table:
+1) Feature table: provides
